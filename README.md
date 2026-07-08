@@ -3,8 +3,8 @@
 
 Email Me 👉 ✉️ **hiraghazan786@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** research to address the risk related to fintech in banks
-- 🌱 **I’m currently learning:** python|STATA|Power bi|Excel and AI
+- 🔭 **I’m currently working on:** research to address the risk banks
+- 🌱 **I’m currently learning:** python|STATA |Excel and AI
 - 👯 **I’m looking to collaborate on:** systemmatic and idiosyncratic risk
 - 🤔 **I’m looking for help with:** systemmatic and idiosyncratic risk in other regional banks
 - 💬 **Ask me about:** Me,my work and my research
